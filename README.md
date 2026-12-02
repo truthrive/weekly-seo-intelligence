@@ -17,7 +17,7 @@ A model-agnostic framework for researching SEO, Generative Engine Optimization (
 ## Commands
 
 | Command | Result |
-|---|---|
+| --- | --- |
 | `/weekly-seo` | All topics over the last seven calendar days, including today |
 | `/weekly-seo geo` | GEO over the default window |
 | `/weekly-seo 14` | All topics over 14 calendar days |
@@ -42,6 +42,7 @@ The [installation guide](docs/installation.md) documents skill discovery for Cla
 ├── PROMPT.md
 ├── PROMPT.en.md
 ├── LICENSE
+├── CHANGELOG.md
 ├── skills/weekly-seo/
 │   ├── SKILL.md
 │   ├── references/
@@ -50,11 +51,16 @@ The [installation guide](docs/installation.md) documents skill discovery for Cla
 │   └── assets/report-template.md
 ├── docs/
 │   ├── installation.md
-│   └── scheduling.md
+│   ├── scheduling.md
+│   └── release.md
 └── examples/sample-report.md
 ```
 
 The [skill](skills/weekly-seo/SKILL.md), [source library](skills/weekly-seo/references/sources.md), [verification rules](skills/weekly-seo/references/verification.md), and [report template](skills/weekly-seo/assets/report-template.md) define the research standard. Update both standalone prompts when that standard changes.
+
+## Release and validation
+
+See the [changelog](CHANGELOG.md) and [release guide](docs/release.md) for local checks and the maintainer checklist.
 
 ## License
 

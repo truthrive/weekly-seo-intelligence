@@ -19,7 +19,7 @@ Include up to three studies or cases when available. For each, give a date, one 
 ## 4. Action Plan
 
 | Priority | Action | Objective | Related finding |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | [P0, P1, or P2] | [action] | [objective] | [finding] |
 
 Use P0 for an immediate check or remediation, P1 for implementation or experimentation, and P2 for monitoring.

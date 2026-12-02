@@ -25,12 +25,12 @@ This example shows how a platform clarification could affect the definition of a
 
 [Study date, evidence label, and direct source]
 
-[Method, sample, market, limitations, potential bias, peer-review status, and applicability in Vietnam or the requested market]
+[Method, sample, market, limitations, potential bias, peer-review or preprint status, and applicability in Vietnam or the requested market]
 
 ## 4. Action Plan
 
 | Priority | Action | Objective | Related finding |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | P2 | Watch for a verified documentation change | Maintain consistent reporting definitions | Illustrative reporting clarification |
 
 ## 5. Strategic Takeaways

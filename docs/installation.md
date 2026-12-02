@@ -15,7 +15,7 @@ git clone https://github.com/truthrive/weekly-seo-intelligence.git
 For a branch preview before merge, check out `feat/initial-release` in the clone. Copy the entire [`skills/weekly-seo` folder](../skills/weekly-seo/SKILL.md), including `references/` and `assets/`, into one parent directory below. Project paths are relative to the workspace where you run the agent. A complete installation ends in `<parent>/weekly-seo/SKILL.md`.
 
 | Host | Project parent | Personal parent | Discover and invoke |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Claude Code | `.claude/skills/` | `~/.claude/skills/` | Type `/weekly-seo help` in the session or ask Claude to use the skill. |
 | Codex | `.agents/skills/` | `~/.agents/skills/` | Use `/skills` or the `$` skill picker in the CLI or IDE, then ask for help or a report. |
 | Gemini CLI | `.gemini/skills/` or `.agents/skills/` | `~/.gemini/skills/` or `~/.agents/skills/` | Use `/skills reload` and `/skills list`. Ask Gemini to use weekly-seo and approve activation if prompted. |

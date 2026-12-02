@@ -7,7 +7,9 @@ Work across these six source groups where relevant. Prioritize the original evid
 3. **Data and research** — Ahrefs, Semrush, Moz, SISTRIX, SparkToro, Similarweb, SE Ranking, BrightLocal, SearchPilot, Pew Research Center.
 4. **Academic** — arXiv, ACM Digital Library, ACL Anthology, Google Research, Microsoft Research.
 5. **Experts** — Barry Schwartz, Glenn Gabe, Aleyda Solis, Lily Ray, Kevin Indig, Mike King, Marie Haynes.
-6. **Social and community** — LinkedIn, X, Reddit, SEOFOMO, Growth Memo. Seek original posts from platform representatives, researchers, and practitioners who did the work.
+6. **Social and community** — LinkedIn, X, Reddit, SEOFOMO, Growth Memo.
+
+Seek original posts from platform representatives, researchers, and practitioners who did the work.
 
 Starting points include the [Google Search Central blog](https://developers.google.com/search/blog), [documentation updates](https://developers.google.com/search/updates), [Search Status Dashboard](https://status.search.google.com/), [Bing Webmaster Blog](https://blogs.bing.com/webmaster/), [Search Engine Land](https://searchengineland.com/), [Search Engine Roundtable](https://www.seroundtable.com/), and [Search Engine Journal](https://www.searchenginejournal.com/).
 
