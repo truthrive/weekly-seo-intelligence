@@ -4,7 +4,7 @@ This file records notable changes to Weekly SEO & AI Search Intelligence. The pr
 
 ## Unreleased
 
-## 1.0.0
+## 1.0.0 - 2026-12-02
 
 Initial public release.
 
