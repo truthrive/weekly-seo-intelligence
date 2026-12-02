@@ -1,32 +1,42 @@
 # Weekly SEO & AI Search Intelligence — illustrative report
 
-**Fictional format example only.** This is not a live research result or a verified industry update. All scenario details and dates below are placeholders; no fabricated citation URLs or statistics are provided.
+**Format example only.** All scenario details below are hypothetical. Bracketed fields show where verified details would appear.
 
 Research window: DD/MM/YYYY – DD/MM/YYYY
-Scope: all topics
+
+Scope: all topics, global
 
 ## 1. Executive Summary
-Illustrative scenario: a search platform publishes a clarification about a reporting metric. Verify the original documentation before treating it as a real finding.
+
+This example shows how a platform clarification could affect the definition of a reporting metric.
 
 ## 2. Weekly Updates
-### AI Search
-**[Illustrative title] Reporting metric clarification** — [publication date] | [evidence label after verification]
 
-- Main finding: [summarize the verified change and availability]
-- Impact: [explain what changes for reporting]
-- Action: compare existing KPI definitions against the original documentation.
-- Source: [insert verified direct URL]
+### AI Search
+
+**[Illustrative title] Reporting metric clarification** — [publication or event date] | [evidence label]
+
+- Main finding — [verified change, rollout status, and availability]
+- Impact — [effect on reporting or interpretation]
+- Action — Compare your KPI definition with the platform's documentation once the clarification has been verified.
+- Original source — [direct URL to the verified clarification]
 
 ## 3. Research & Insights
-No real study is included in this fictional example. A real report should identify methods, sample, market, limitations, bias and applicability in Vietnam.
+
+[Study date, evidence label, and direct source]
+
+[Method, sample, market, limitations, potential bias, peer-review status, and applicability in Vietnam or the requested market]
 
 ## 4. Action Plan
+
 | Priority | Action | Objective | Related finding |
 |---|---|---|---|
-| P2 | Verify original documentation | Avoid premature reporting changes | Illustrative update |
+| P2 | Watch for a verified documentation change | Maintain consistent reporting definitions | Illustrative reporting clarification |
 
 ## 5. Strategic Takeaways
-Check metric definitions and availability before modifying dashboards.
+
+Check metric definitions before modifying dashboards.
 
 ## 6. Research Limitations
-No live sources were researched for this example. No evidence label can be assigned to the fictional scenario. In a real report, list actual source coverage and access failures.
+
+This example uses placeholders throughout. In a live report, list the actual groups and sources checked, coverage gaps, inaccessible sources, and unverified claims.

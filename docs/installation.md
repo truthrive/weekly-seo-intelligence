@@ -1,32 +1,45 @@
 # Installation
 
-## Chat users
-Copy the entire [Vietnamese prompt](../PROMPT.md) or [English prompt](../PROMPT.en.md) into a new web-enabled chat. Check the actual scheduling confirmation. If unsupported, use manual commands in the same context or save the prompt in a project.
+## Standalone prompt
 
-## Agent users
-The portable skill is [skills/weekly-seo](../skills/weekly-seo/SKILL.md). Install the entire folder, including references and assets, using your host's documented skill mechanism.
+Open a chat that supports live web search and can open source pages. Copy the entire [English prompt](../PROMPT.en.md) or [Vietnamese prompt](../PROMPT.md). To run immediately, add your report request below the pasted prompt in the same message. To request a schedule, paste the prompt on its own and follow the [scheduling guide](scheduling.md).
 
-Clone after the initial release is merged:
+## Agent Skill
+
+Clone the repository or download the source for the branch or tag you want to use.
 
 ```sh
 git clone https://github.com/truthrive/weekly-seo-intelligence.git
-cd weekly-seo-intelligence
 ```
 
-For Claude Code, a project-scoped installation commonly uses `.claude/skills/weekly-seo/`; a personal installation uses `~/.claude/skills/weekly-seo/`. Copy the entire folder. For Codex and Gemini CLI, consult the current host documentation for skill directories, installer and invocation syntax. Other Agent Skills hosts may have different locations.
+For a branch preview before merge, check out `feat/initial-release` in the clone. Copy the entire [`skills/weekly-seo` folder](../skills/weekly-seo/SKILL.md), including `references/` and `assets/`, into one parent directory below. Project paths are relative to the workspace where you run the agent. A complete installation ends in `<parent>/weekly-seo/SKILL.md`.
 
-Official reference points:
-- [Agent Skills specification](https://agentskills.io/specification)
-- [Claude Code documentation](https://code.claude.com/docs/en/skills)
-- [Codex documentation](https://developers.openai.com/codex/skills/)
-- [Gemini CLI documentation](https://geminicli.com/docs/)
+| Host | Project parent | Personal parent | Discover and invoke |
+|---|---|---|---|
+| Claude Code | `.claude/skills/` | `~/.claude/skills/` | Type `/weekly-seo help` in the session or ask Claude to use the skill. |
+| Codex | `.agents/skills/` | `~/.agents/skills/` | Use `/skills` or the `$` skill picker in the CLI or IDE, then ask for help or a report. |
+| Gemini CLI | `.gemini/skills/` or `.agents/skills/` | `~/.gemini/skills/` or `~/.agents/skills/` | Use `/skills reload` and `/skills list`. Ask Gemini to use weekly-seo and approve activation if prompted. |
+| GitHub Copilot | `.github/skills/` | `~/.copilot/skills/` | In a supported surface such as Copilot CLI, ask to use the skill by name. For cloud execution, make the project copy available in the remote repository. |
 
-These are documentation pointers, not a claim that installation has been tested across hosts.
+For example, in a shell opened in the **target** project, copy from the downloaded repository to Codex's workspace directory. Substitute the source path and the parent for your host. If a copy already exists, update it in place and keep a single `weekly-seo` folder.
+
+```sh
+mkdir -p .agents/skills
+cp -R /path/to/weekly-seo-intelligence/skills/weekly-seo .agents/skills/
+```
+
+```powershell
+New-Item -ItemType Directory -Force -Path .agents/skills | Out-Null
+Copy-Item -LiteralPath 'C:\path\to\weekly-seo-intelligence\skills\weekly-seo' -Destination .agents/skills -Recurse -Force
+```
+
+Open the agent in the target workspace. If it does not discover the skill, refresh its skills or start a new session as supported by that host. The `/weekly-seo` examples are portable input conventions. Claude Code exposes the skill as a native slash command. On hosts without that native command, use the host's skill picker, omit the leading slash, or use plain language.
+
+Install paths and invocation are documented by the host vendors. End-to-end activation, live research and scheduled delivery have not been tested across these hosts. [Agent Skills specification](https://agentskills.io/specification) · [Claude Code](https://code.claude.com/docs/en/skills) · [Codex](https://developers.openai.com/codex/skills) · [Gemini CLI](https://geminicli.com/docs/cli/skills/) · [GitHub Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/add-skills)
 
 ## Smoke test
-1. Request weekly-seo help; expect usage only, no research.
-2. Request a technical SEO report for the last seven days; expect the six-section format, source links and limitations.
-3. Without web access, expect an explicit limitation rather than invented updates.
-4. Verify the skill has not created or changed a scheduled task.
 
-The host must provide web research. Some coding agents have no web search or restrict network access. Do not grant broad network permissions solely to install this framework.
+1. Ask the installed skill for help. Expect usage only, with no research or task changes.
+2. Ask for technical SEO over the last seven calendar days. In a web-enabled session, expect an inclusive date range, the six-section format, direct sources for any findings, and coverage limitations.
+3. In a session without web research or original-source access, expect a limitation message without an intelligence report.
+4. Check that installation and manual runs leave scheduled tasks untouched.
